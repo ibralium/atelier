@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Atelier
+message: "Pour citer cette application, merci d'utiliser ces informations."
+type: software
+authors:
+  - alias: Ibralium
+version: "6.0"
+date-released: "2026-12-30"
+license-url: "https://github.com/ibralium/atelier/blob/main/LICENSE"
+repository-code: "https://github.com/ibralium/atelier"

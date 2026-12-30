@@ -1,0 +1,51 @@
+LICENCE D'UTILISATION D'ATELIER
+Copyright © 2026 Ibralium. Tous droits réservés.
+
+1. Ce que tu peux faire
+   - Télécharger Atelier depuis la page officielle, l'installer et l'utiliser
+     gratuitement, à titre personnel et non commercial.
+   - Lire le code source, par exemple pour vérifier qu'il est sûr.
+   - En garder une copie de sauvegarde pour toi.
+   Ce que tu crées avec Atelier (pièces, images, vidéos, programmes, projets)
+   est à toi. L'auteur d'Atelier ne réclame aucun droit dessus.
+
+2. Ce qui demande l'accord écrit de l'auteur
+   - Redistribuer Atelier, entier ou en partie, modifié ou non, ailleurs que
+     par un lien vers la page officielle.
+   - Publier une version modifiée ou un logiciel qui en reprend le code.
+   - Vendre Atelier, le louer, ou l'inclure dans un produit ou un service.
+   - Enlever ou changer le nom de l'auteur, cette licence ou les mentions de
+     droits d'auteur, ou présenter Atelier comme ton propre travail.
+   - Utiliser le nom ou l'icône d'Atelier d'une façon qui laisse croire que
+     ton projet est officiel ou approuvé par l'auteur.
+
+3. GitHub
+   Le code est publié sur GitHub. Les conditions de GitHub permettent à ses
+   utilisateurs de voir le dépôt et d'en faire une copie (« fork ») sur
+   GitHub. Cette licence ne retire pas ce droit et n'en donne pas d'autre.
+
+4. Autres logiciels
+   Les éléments cités dans MENTIONS.md gardent leur propre licence, qui passe
+   avant celle-ci pour ces éléments.
+
+5. Sans garantie
+   Atelier est fourni tel quel, sans garantie d'aucune sorte. Dans les limites
+   permises par la loi, l'auteur n'est pas responsable des dommages liés à son
+   utilisation : perte de données, pièce ratée, matériel abîmé, etc. Vérifie
+   toi-même toute pièce, tout montage électrique et tout meuble dont dépend la
+   sécurité de quelqu'un.
+
+6. Fin des droits
+   Ces droits s'arrêtent si tu ne respectes pas cette licence.
+
+------------------------------------------------------------------------
+SUMMARY IN ENGLISH (the French text prevails)
+
+Copyright © 2026 Ibralium. All rights reserved. You may download, install and
+use Atelier free of charge for personal, non-commercial purposes, read its
+source code, and keep a backup copy. What you create with it is yours. Without
+the author's written permission you may not redistribute it, publish modified
+versions, sell it or include it in a product or service, remove the author's
+name or notices, or present it as your own work. Rights granted to GitHub
+users by GitHub's Terms of Service are unaffected. Third-party elements listed
+in MENTIONS.md keep their own licences. Provided "as is", without warranty.
